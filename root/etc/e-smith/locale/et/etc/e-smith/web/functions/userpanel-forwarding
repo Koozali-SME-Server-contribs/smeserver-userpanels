@@ -1,0 +1,50 @@
+<lexicon lang="et">
+    <entry>
+      <base>Forward Mail</base>
+      <trans>E-posti edastamine</trans>
+    </entry>
+    <entry>
+      <base>FORM_TITLE</base>
+      <trans>Muuda e-posti tagastust</trans>
+    </entry>
+    <entry>
+      <base>DESCRIPTION</base>
+      <trans><![CDATA[ <P>Oma e-posti edastamise muutmiseks.</p> <p>Vali edastamise viis, ja sisesta aadress kuhu edastada kui vaja</P> ]]></trans>
+    </entry>
+    <entry>
+      <base>LOCAL</base>
+      <trans>Edasta lokaalselt</trans>
+    </entry>
+    <entry>
+      <base>FORWARD</base>
+      <trans>Edasta antud aadressile</trans>
+    </entry>
+    <entry>
+      <base>BOTH</base>
+      <trans>Edasta ja jäta koopia</trans>
+    </entry>
+    <entry>
+      <base>UNACCEPTABLE_CHARS</base>
+      <trans>Sobimatu sümbol, või puuduv domeeni nimi.</trans>
+    </entry>
+    <entry>
+      <base>VALID_EMAIL_NEEDED</base>
+      <trans>E-mail on vajalik</trans>
+    </entry>
+    <entry>
+      <base>EMAIL_DELIVERY</base>
+      <trans>E-posti tagastus</trans>
+    </entry>
+    <entry>
+      <base>FORWARDING_ADDRESS</base>
+      <trans>Aadress kuhu edastada</trans>
+    </entry>
+    <entry>
+      <base>ERROR_UPDATING</base>
+      <trans>Viga seadistuste uuendamisel</trans>
+    </entry>
+    <entry>
+      <base>SUCCESS</base>
+      <trans>Seadistused on uuendatud.</trans>
+    </entry>
+</lexicon>

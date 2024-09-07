@@ -1,0 +1,50 @@
+<lexicon lang="da">
+    <entry>
+      <base>Forward Mail</base>
+      <trans>Videresend mail</trans>
+    </entry>
+    <entry>
+      <base>FORM_TITLE</base>
+      <trans>Skift indstillinger for levering af e mail</trans>
+    </entry>
+    <entry>
+      <base>DESCRIPTION</base>
+      <trans><![CDATA[ <P>To change your email delivery.</p> <p>Select a delivery method, and a forwarding email address if necessary</P> ]]></trans>
+    </entry>
+    <entry>
+      <base>LOCAL</base>
+      <trans>Aflever post lokalt</trans>
+    </entry>
+    <entry>
+      <base>FORWARD</base>
+      <trans>Videresend til adressen nedenfor</trans>
+    </entry>
+    <entry>
+      <base>BOTH</base>
+      <trans>Aflever lokalt og videresend</trans>
+    </entry>
+    <entry>
+      <base>UNACCEPTABLE_CHARS</base>
+      <trans>Ugyldige tegn, eller der mangler domæne navn.</trans>
+    </entry>
+    <entry>
+      <base>VALID_EMAIL_NEEDED</base>
+      <trans>Skal være en gyldig email-adresse</trans>
+    </entry>
+    <entry>
+      <base>EMAIL_DELIVERY</base>
+      <trans>Postlevering</trans>
+    </entry>
+    <entry>
+      <base>FORWARDING_ADDRESS</base>
+      <trans>Adresse til videresendelse</trans>
+    </entry>
+    <entry>
+      <base>ERROR_UPDATING</base>
+      <trans>Der opstod en fejl i forbindelse med opdatering af dine indstillinger.</trans>
+    </entry>
+    <entry>
+      <base>SUCCESS</base>
+      <trans>De nye indstillinger er gemt.</trans>
+    </entry>
+</lexicon>

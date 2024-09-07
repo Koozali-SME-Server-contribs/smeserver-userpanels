@@ -1,0 +1,50 @@
+<lexicon lang="sv">
+    <entry>
+      <base>Forward Mail</base>
+      <trans>Vidarebefordra e-post</trans>
+    </entry>
+    <entry>
+      <base>FORM_TITLE</base>
+      <trans>Ändra e-postleveranser</trans>
+    </entry>
+    <entry>
+      <base>DESCRIPTION</base>
+      <trans><![CDATA[ <P>To change your email delivery.</p> <p>Select a delivery method, and a forwarding email address if necessary</P> ]]></trans>
+    </entry>
+    <entry>
+      <base>LOCAL</base>
+      <trans>Leverera e-post lokalt</trans>
+    </entry>
+    <entry>
+      <base>FORWARD</base>
+      <trans>Vidarebefordra till adressen nedan</trans>
+    </entry>
+    <entry>
+      <base>BOTH</base>
+      <trans>Leverera både lokalt och vidarebefordra</trans>
+    </entry>
+    <entry>
+      <base>UNACCEPTABLE_CHARS</base>
+      <trans>Otillåtna tecken eller så saknas domännamnet.</trans>
+    </entry>
+    <entry>
+      <base>VALID_EMAIL_NEEDED</base>
+      <trans>A valid email address is needed</trans>
+    </entry>
+    <entry>
+      <base>EMAIL_DELIVERY</base>
+      <trans>E-postleverans</trans>
+    </entry>
+    <entry>
+      <base>FORWARDING_ADDRESS</base>
+      <trans>Adress för vidarebefordran</trans>
+    </entry>
+    <entry>
+      <base>ERROR_UPDATING</base>
+      <trans>Ett fel uppstod vid uppdatering av dina inställningar.</trans>
+    </entry>
+    <entry>
+      <base>SUCCESS</base>
+      <trans>Dina inställningar har sparats.</trans>
+    </entry>
+</lexicon>

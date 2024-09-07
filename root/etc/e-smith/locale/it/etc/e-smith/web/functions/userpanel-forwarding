@@ -1,0 +1,50 @@
+<lexicon lang="it">
+    <entry>
+      <base>Forward Mail</base>
+      <trans>Consegna email localmente</trans>
+    </entry>
+    <entry>
+      <base>FORM_TITLE</base>
+      <trans>Cambia la consegna email</trans>
+    </entry>
+    <entry>
+      <base>DESCRIPTION</base>
+      <trans><![CDATA[ <P>Per cambiare la consegna delle email.</p> <p>Seleziona un metodo di consegna, e l'indirizzo di inoltro se necessario</P> ]]></trans>
+    </entry>
+    <entry>
+      <base>LOCAL</base>
+      <trans>Consegna email localmente</trans>
+    </entry>
+    <entry>
+      <base>FORWARD</base>
+      <trans>Inoltra email all'indirizzo sottostante</trans>
+    </entry>
+    <entry>
+      <base>BOTH</base>
+      <trans>Consegna localmente e inoltra</trans>
+    </entry>
+    <entry>
+      <base>UNACCEPTABLE_CHARS</base>
+      <trans>Caratteri non corretti o nome Dominio mancante</trans>
+    </entry>
+    <entry>
+      <base>VALID_EMAIL_NEEDED</base>
+      <trans>E' necessario un indirizzo e-mail valido</trans>
+    </entry>
+    <entry>
+      <base>EMAIL_DELIVERY</base>
+      <trans>Consegna email</trans>
+    </entry>
+    <entry>
+      <base>FORWARDING_ADDRESS</base>
+      <trans>Indirizzo d'inoltro</trans>
+    </entry>
+    <entry>
+      <base>ERROR_UPDATING</base>
+      <trans>Errore</trans>
+    </entry>
+    <entry>
+      <base>SUCCESS</base>
+      <trans>La nuova configurazione è stata salvata.</trans>
+    </entry>
+</lexicon>

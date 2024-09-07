@@ -1,0 +1,50 @@
+<lexicon lang="ro">
+    <entry>
+      <base>Forward Mail</base>
+      <trans>redirectează mail</trans>
+    </entry>
+    <entry>
+      <base>FORM_TITLE</base>
+      <trans>Schimbă livrarea mailului</trans>
+    </entry>
+    <entry>
+      <base>DESCRIPTION</base>
+      <trans><![CDATA[ <P>To change your email delivery.</p> <p>Select a delivery method, and a forwarding email address if necessary</P> ]]></trans>
+    </entry>
+    <entry>
+      <base>LOCAL</base>
+      <trans>Livrează local</trans>
+    </entry>
+    <entry>
+      <base>FORWARD</base>
+      <trans>Livrează la adresa de mai jos</trans>
+    </entry>
+    <entry>
+      <base>BOTH</base>
+      <trans>Livrează și local și la adresa </trans>
+    </entry>
+    <entry>
+      <base>UNACCEPTABLE_CHARS</base>
+      <trans>Caractere neacceptate sau numele de domeniu lipseste.</trans>
+    </entry>
+    <entry>
+      <base>VALID_EMAIL_NEEDED</base>
+      <trans>Trebuie să fie o adresă e-mail validă</trans>
+    </entry>
+    <entry>
+      <base>EMAIL_DELIVERY</base>
+      <trans>Livrare mail</trans>
+    </entry>
+    <entry>
+      <base>FORWARDING_ADDRESS</base>
+      <trans>Adresă de redirectare</trans>
+    </entry>
+    <entry>
+      <base>ERROR_UPDATING</base>
+      <trans>A apărut o eroare la salvarea setărilor</trans>
+    </entry>
+    <entry>
+      <base>SUCCESS</base>
+      <trans>Setările au fost salvate.</trans>
+    </entry>
+</lexicon>

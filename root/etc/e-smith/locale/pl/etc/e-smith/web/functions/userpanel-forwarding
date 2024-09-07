@@ -1,0 +1,50 @@
+<lexicon lang="pl">
+    <entry>
+      <base>Forward Mail</base>
+      <trans>Forward Mail</trans>
+    </entry>
+    <entry>
+      <base>FORM_TITLE</base>
+      <trans>Change email delivery</trans>
+    </entry>
+    <entry>
+      <base>DESCRIPTION</base>
+      <trans><![CDATA[ <P>To change your email delivery.</p> <p>Select a delivery method, and a forwarding email address if necessary</P> ]]></trans>
+    </entry>
+    <entry>
+      <base>LOCAL</base>
+      <trans>Deliver email locally</trans>
+    </entry>
+    <entry>
+      <base>FORWARD</base>
+      <trans>Forward to address below</trans>
+    </entry>
+    <entry>
+      <base>BOTH</base>
+      <trans>Both deliver locally and forward</trans>
+    </entry>
+    <entry>
+      <base>UNACCEPTABLE_CHARS</base>
+      <trans>Unacceptable characters, or Domain name missing.</trans>
+    </entry>
+    <entry>
+      <base>VALID_EMAIL_NEEDED</base>
+      <trans>A valid email address is needed</trans>
+    </entry>
+    <entry>
+      <base>EMAIL_DELIVERY</base>
+      <trans>Email Delivery</trans>
+    </entry>
+    <entry>
+      <base>FORWARDING_ADDRESS</base>
+      <trans>Forwarding Address</trans>
+    </entry>
+    <entry>
+      <base>ERROR_UPDATING</base>
+      <trans>Error updating your settings.</trans>
+    </entry>
+    <entry>
+      <base>SUCCESS</base>
+      <trans>Your settings have been saved.</trans>
+    </entry>
+</lexicon>

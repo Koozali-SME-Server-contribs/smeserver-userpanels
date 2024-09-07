@@ -1,0 +1,50 @@
+<lexicon lang="de">
+    <entry>
+      <base>Forward Mail</base>
+      <trans>Weiterleiten Mail</trans>
+    </entry>
+    <entry>
+      <base>FORM_TITLE</base>
+      <trans>E-Mail Auslieferung ändern</trans>
+    </entry>
+    <entry>
+      <base>DESCRIPTION</base>
+      <trans><![CDATA[ <P>Verändern Sie die Auslieferung von E-Mail.</p> <p>Wählen Sie iene Methode aus und geben Sie eine Weiterleitungsadresse an, falls erforderlich.</P> ]]></trans>
+    </entry>
+    <entry>
+      <base>LOCAL</base>
+      <trans>E-Mail lokal zustellen</trans>
+    </entry>
+    <entry>
+      <base>FORWARD</base>
+      <trans>E-Mail weiterleiten</trans>
+    </entry>
+    <entry>
+      <base>BOTH</base>
+      <trans>Auslieferung lokal und weiterleiten</trans>
+    </entry>
+    <entry>
+      <base>UNACCEPTABLE_CHARS</base>
+      <trans>Unzulässige Zeichen oder fehlender Domänen-Name.</trans>
+    </entry>
+    <entry>
+      <base>VALID_EMAIL_NEEDED</base>
+      <trans>Eine gültige E-Mail-Adresse wird benötigt</trans>
+    </entry>
+    <entry>
+      <base>EMAIL_DELIVERY</base>
+      <trans>E-Mail Auslieferung</trans>
+    </entry>
+    <entry>
+      <base>FORWARDING_ADDRESS</base>
+      <trans>Weiterleitungsadresse</trans>
+    </entry>
+    <entry>
+      <base>ERROR_UPDATING</base>
+      <trans>Fehler bei der Aktualisierung Ihrer Einstellungen.</trans>
+    </entry>
+    <entry>
+      <base>SUCCESS</base>
+      <trans>Ihre Einstellungen wurden erfolgreich gespeichert.</trans>
+    </entry>
+</lexicon>

@@ -1,0 +1,50 @@
+<lexicon lang="es">
+    <entry>
+      <base>Forward Mail</base>
+      <trans>Reenvío de Email</trans>
+    </entry>
+    <entry>
+      <base>FORM_TITLE</base>
+      <trans>Cambiar entrega de email</trans>
+    </entry>
+    <entry>
+      <base>DESCRIPTION</base>
+      <trans><![CDATA[ <P>To change your email delivery.</p> <p>Select a delivery method, and a forwarding email address if necessary</P> ]]></trans>
+    </entry>
+    <entry>
+      <base>LOCAL</base>
+      <trans>Entregar correo electrónico localmente</trans>
+    </entry>
+    <entry>
+      <base>FORWARD</base>
+      <trans>Reenviar correo electrónico a la siguiente dirección</trans>
+    </entry>
+    <entry>
+      <base>BOTH</base>
+      <trans>Entrega local y reenvío</trans>
+    </entry>
+    <entry>
+      <base>UNACCEPTABLE_CHARS</base>
+      <trans>Caracteres no válidos, o Nombre de Dominio inexistente.</trans>
+    </entry>
+    <entry>
+      <base>VALID_EMAIL_NEEDED</base>
+      <trans>A valid email address is needed</trans>
+    </entry>
+    <entry>
+      <base>EMAIL_DELIVERY</base>
+      <trans>Entrega de Correo Electrónico</trans>
+    </entry>
+    <entry>
+      <base>FORWARDING_ADDRESS</base>
+      <trans>Dirección de Reenvío</trans>
+    </entry>
+    <entry>
+      <base>ERROR_UPDATING</base>
+      <trans>Error actualizando su configuración.</trans>
+    </entry>
+    <entry>
+      <base>SUCCESS</base>
+      <trans>Su configuración ha sido guardada.</trans>
+    </entry>
+</lexicon>

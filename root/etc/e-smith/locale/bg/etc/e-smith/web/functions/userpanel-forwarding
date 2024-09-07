@@ -1,0 +1,50 @@
+<lexicon lang="bg">
+    <entry>
+      <base>Forward Mail</base>
+      <trans>Препращане на поща</trans>
+    </entry>
+    <entry>
+      <base>FORM_TITLE</base>
+      <trans>Промени доставката на ел. поща</trans>
+    </entry>
+    <entry>
+      <base>DESCRIPTION</base>
+      <trans><![CDATA[ <P>За да промените начина на доставка на ел. поща,</p> <p>изберете начина на доставка и, ако е необходимо, адрес за пренасочване</P> ]]></trans>
+    </entry>
+    <entry>
+      <base>LOCAL</base>
+      <trans>Локално доставяне на електронна поща</trans>
+    </entry>
+    <entry>
+      <base>FORWARD</base>
+      <trans>Препрати към адреса по-долу</trans>
+    </entry>
+    <entry>
+      <base>BOTH</base>
+      <trans>Едновременно доставяне локално и препращане</trans>
+    </entry>
+    <entry>
+      <base>UNACCEPTABLE_CHARS</base>
+      <trans>Недопустими символи или пропуснато име на домейн.</trans>
+    </entry>
+    <entry>
+      <base>VALID_EMAIL_NEEDED</base>
+      <trans>Нужен е валиден ел. адрес</trans>
+    </entry>
+    <entry>
+      <base>EMAIL_DELIVERY</base>
+      <trans>Доставка на ел. поща</trans>
+    </entry>
+    <entry>
+      <base>FORWARDING_ADDRESS</base>
+      <trans>Адрес за препращане</trans>
+    </entry>
+    <entry>
+      <base>ERROR_UPDATING</base>
+      <trans>Грешка при актуализация на настройките.</trans>
+    </entry>
+    <entry>
+      <base>SUCCESS</base>
+      <trans>Настройките бяха запазени.</trans>
+    </entry>
+</lexicon>
