@@ -6,7 +6,7 @@ Summary: Panels to let users to change server settings.
 %define name smeserver-userpanels
 Name: %{name}
 %define version 1.3
-%define release 4
+%define release 5
 Version: %{version}
 Release: %{release}%{?dist}
 License: GNU GPL version 2
@@ -16,8 +16,8 @@ Source: %{name}-%{version}.tar.xz
 BuildArchitectures: noarch
 BuildRoot: /var/tmp/%{name}-%{version}
 Requires: smeserver-release >= 10
-Requires: e-smith-formmagick >= 1.4.0-12
-BuildRequires: e-smith-devtools >= 1.13.1-03
+Requires: smeserver-formmagick >= 1.4.0-12
+BuildRequires: smeserver-devtools >= 1.13.1-03
 AutoReqProv: no
 
 %description
@@ -26,6 +26,9 @@ Change password,Forward mail, Backup users home directory,
 Delegate creation of users with restrictions.
 
 %changelog
+* Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 1.3-5.sme
+- Fix e-smith references in smeserver-userpanels [SME: 12732]
+
 * Sat Sep 07 2024 cvs2git.sh aka Brian Read <brianr@koozali.org> 1.3-4.sme
 - Roll up patches and move to git repo [SME: 12338]
 
