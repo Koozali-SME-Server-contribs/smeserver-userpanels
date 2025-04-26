@@ -5,8 +5,8 @@
 Summary: Panels to let users to change server settings.
 %define name smeserver-userpanels
 Name: %{name}
-%define version 1.3
-%define release 5
+%define version 11.0.0
+%define release 1
 Version: %{version}
 Release: %{release}%{?dist}
 License: GNU GPL version 2
@@ -26,6 +26,9 @@ Change password,Forward mail, Backup users home directory,
 Delegate creation of users with restrictions.
 
 %changelog
+* Wed Apr 23 2025 Brian Read <brianr@koozali.org> 11.0.0-1.sme
+- Add SM2 panel
+
 * Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 1.3-5.sme
 - Fix e-smith references in smeserver-userpanels [SME: 12732]
 
