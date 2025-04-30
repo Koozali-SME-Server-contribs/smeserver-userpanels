@@ -9,7 +9,6 @@
 'usp_Account' => 'Account',
 'usp_PANELTABLE_panel_action_was_successful' => 'PANELTABLE panel action was successful',
 'usp_Choose_a_user' => 'Choose a user',
-'usp_><%=l('Panel' => '><%=l('panel',
 'usp_Description' => 'Description',
 'usp_Select' => 'Select',
 'usp_Save' => 'Save',

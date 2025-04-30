@@ -76,7 +76,7 @@ sub main {
     my $title = $c->l('usp_User_panel_access_');
     my $modul = '';
 
-    $usp_data{'trt'} = 'PANELTABLE'; #'USERTABLE';
+    $usp_data{'trt'} = 'USERTABLE';
     
     #Load any DB entries into the <prefix>_data area so as they are preset in the form
     # which DB - this only really works if the initial panel is a PARAMS type panel and not a TABLE
