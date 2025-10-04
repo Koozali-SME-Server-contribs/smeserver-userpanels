@@ -6,7 +6,7 @@ Summary: Panels to let users to change server settings.
 %define name smeserver-userpanels
 Name: %{name}
 %define version 11.0.0
-%define release 2
+%define release 4
 Version: %{version}
 Release: %{release}%{?dist}
 License: GNU GPL version 2
@@ -26,8 +26,14 @@ Change password,Forward mail, Backup users home directory,
 Delegate creation of users with restrictions.
 
 %changelog
+* Sat Oct 04 2025 Brian Read <brianr@koozali.org> 11.0.0-4.sme
+- Delete en.pm and create .lex file if needed [SME: 13214]
+
+* Sat Oct 04 2025 Brian Read <brianr@koozali.org> 11.0.0-3.sme
+- Remove smanager-refresh from spec file [SME: 13212]
+
 * Wed Apr 30 2025 Brian Read <brianr@koozali.org> 11.0.0-2.sme
-- Add signal-event smanager-refreshg in spec file  [SME: 12992]
+- Add signal-event smanager-refresh in spec file  [SME: 12992]
 - And fix up initial panel and lex file
 
 * Wed Apr 23 2025 Brian Read <brianr@koozali.org> 11.0.0-1.sme
@@ -231,7 +237,6 @@ fi
 if [ -d /etc/e-smith/events/conf-userpanel ] ; then
    /sbin/e-smith/signal-event conf-userpanel
 fi
-/usr/sbin/e-smith/signal-event smanager-refresh
 
 %postun
 #uninstall
