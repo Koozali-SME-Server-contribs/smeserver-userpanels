@@ -36,11 +36,11 @@ use Data::Dumper;
 
 use esmith::util;
 use esmith::util::network;
-use esmith::ConfigDB;
-use esmith::AccountsDB;
+use esmith::ConfigDB::UTF8;
+use esmith::AccountsDB::UTF8;
 use esmith::NetworksDB;
-use esmith::HostsDB;
-use esmith::DomainsDB;
+use esmith::HostsDB::UTF8;
+use esmith::DomainsDB::UTF8;
 
 my $cdb;
 my $adb;
@@ -66,11 +66,11 @@ sub main {
     $c->app->log->info( $c->log_req );
 
 	#The most common ones
-	 $cdb = esmith::ConfigDB->open()   || die("Couldn't open config db");
-	 $adb = esmith::AccountsDB->open() || die("Couldn't open Accounts db");
+	 $cdb = esmith::ConfigDB::UTF8->open()   || die("Couldn't open config db");
+	 $adb = esmith::AccountsDB::UTF8->open() || die("Couldn't open Accounts db");
 	 $ndb = esmith::NetworksDB->open() || die("Couldn't open Network db");
-	 $hdb = esmith::HostsDB->open() 	  || die("Couldn't open Hosts db");
-	 $ddb = esmith::DomainsDB->open()  || die("Couldn't open Domains db");
+	 $hdb = esmith::HostsDB::UTF8->open() 	  || die("Couldn't open Hosts db");
+	 $ddb = esmith::DomainsDB::UTF8->open()  || die("Couldn't open Domains db");
 
     my %usp_data = ();
     my $title = $c->l('usp_User_panel_access_');
@@ -118,25 +118,26 @@ sub do_update {
 	my $modul = '';
 
 	#The most common ones - you might want to comment out any not used.
-	$cdb = esmith::ConfigDB->open()   || die("Couldn't open config db");
-	$adb = esmith::AccountsDB->open() || die("Couldn't open Accounts db");
+	$cdb = esmith::ConfigDB::UTF8->open()   || die("Couldn't open config db");
+	$adb = esmith::AccountsDB::UTF8->open() || die("Couldn't open Accounts db");
 	$ndb = esmith::NetworksDB->open() || die("Couldn't open Network db");
-	$hdb = esmith::HostsDB->open() 	  || die("Couldn't open Hosts db");
-	$ddb = esmith::DomainsDB->open()  || die("Couldn't open Domains db");
+	$hdb = esmith::HostsDB::UTF8->open() 	  || die("Couldn't open Hosts db");
+	$ddb = esmith::DomainsDB::UTF8->open()  || die("Couldn't open Domains db");
 
     my %usp_data = ();
     my $title = $c->l('usp_User_panel_access_');
 
 	# Accessing all POST/GET parameters
-    my $params = $c->req->params->to_hash;
+	my %params = %{ $c->req->params->to_hash };
 
-    # Get number of POST parameters
-    #my $num_params = keys scaler %$params;
-    
-    #Params are available in the hash "params" - copy to the prefix_data hash
-    #while (my ($key, $value) = each %{$c->req->params->to_hash}) {
-    #    $usp_data{$key} = $value;
-    #}
+	# Get number of POST parameters correctly
+	my $num_params = keys %params;
+
+	# Copy params safely
+	while (my ($key, $value) = each %params) {
+		$usp_data{$key} = $value;
+	}
+
 
     # the value of trt will tell you which panel has returned    
     my $trt = $c->param('trt') || 'USERTABLE'; #hidden control on every form.
@@ -225,18 +226,19 @@ sub do_display {
     $c->app->log->info($c->log_req);
 
 	#The most common ones - you might want to comment out any not used.
-	$cdb = esmith::ConfigDB->open()   || die("Couldn't open config db");
-	$adb = esmith::AccountsDB->open() || die("Couldn't open Accounts db");
+	$cdb = esmith::ConfigDB::UTF8->open()   || die("Couldn't open config db");
+	$adb = esmith::AccountsDB::UTF8->open() || die("Couldn't open Accounts db");
 	$ndb = esmith::NetworksDB->open() || die("Couldn't open Network db");
-	$hdb = esmith::HostsDB->open() 	  || die("Couldn't open Hosts db");
-	$ddb = esmith::DomainsDB->open()  || die("Couldn't open Domains db");
+	$hdb = esmith::HostsDB::UTF8->open() 	  || die("Couldn't open Hosts db");
+	$ddb = esmith::DomainsDB::UTF8->open()  || die("Couldn't open Domains db");
     
     my %usp_data = ();
     my $title = $c->l('usp_User_panel_access_');
     my $modul = "";
 
 	# Accessing all parameters
-    my %params = $c->req->params->to_hash;
+
+    my %params = %{$c->req->params->to_hash};
 
     # Get number of parameters
     my $num_params = keys %params;
@@ -245,9 +247,9 @@ sub do_display {
     my $is_new_record = ($c->req->method() eq 'POST');
     
     #Params are available in the hash "params" - copy to the prefix_data hash
-    #while (my ($key, $value) = each %{$c->req->params->to_hash}) {
-    #    $usp_data{$key} = $value;
-    #}
+    while (my ($key, $value) = each %{$c->req->params->to_hash}) {
+        $usp_data{$key} = $value;
+    }
 
     # the value of trt will tell you which panel has returned   
     if (! $trt){ 
