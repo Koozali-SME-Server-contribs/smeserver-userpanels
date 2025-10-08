@@ -387,7 +387,7 @@ END_TEXT
     }#if ulist = 0
     }#if accounts >0
 
-    print $q->endform;
+    print $q->end_form;
 #    print $q->p ($q->hr, $q->font ({size => "-1"}, "www.dungog.net/sme",
     esmith::cgi::genFooter($q);
 
@@ -522,7 +522,7 @@ END_TEXT
     esmith::cgi5::genHeaderNonCacheable
 	($q, \%conf, 'Create a new user account');
 
-    print $q->startform (-method => 'POST',
+    print $q->start_form (-method => 'POST',
 			 -action => $q->url (-absolute => 1));
 
     print $q->table ({border => 0, cellspacing => 0, cellpadding => 4},
@@ -598,9 +598,9 @@ END_TEXT
 		      -override => 1,
 		      -default => 'performCreate');
 
-    print $q->endform;
+    print $q->end_form;
 
-    print $q->endform;
+    print $q->end_form;
 
 #    print $q->p ($q->hr, $q->font ({size => "-1"}, "www.dungog.net/sme"));
     esmith::cgi::genFooter($q);
@@ -954,7 +954,7 @@ sub modifyUser ($)
     esmith::cgi5::genHeaderNonCacheable ($q, \%conf, 'Modify user account');
 
     print
-	$q->startform (-method => 'POST', -action => $q->url (-absolute => 1));
+	$q->start_form (-method => 'POST', -action => $q->url (-absolute => 1));
 
     my $acct = $q->param ('acct');
     my $fGroup = $q->param ('fGroup');
@@ -1046,7 +1046,7 @@ sub modifyUser ($)
 			  -override => 1,
 			  -default => 'performModify');
 
-    print $q->endform;
+    print $q->end_form;
 
 #    print $q->p ($q->hr, $q->font ({size => "-1"}, "www.dungog.net/sme"));
     esmith::cgi::genFooter($q);
@@ -1386,7 +1386,7 @@ sub deleteUser ($)
 
     esmith::cgi5::genHeaderNonCacheable ($q, \%conf, 'Remove user account');
 
-    print $q->startform
+    print $q->start_form
 	(-method => 'POST', -action => $q->url (-absolute => 1));
 
     my $acct = $q->param ('acct');
@@ -1416,7 +1416,7 @@ sub deleteUser ($)
 			  -default  => 'performDelete');
     }
 
-    print $q->endform;
+    print $q->end_form;
     esmith::cgi::genFooter($q);
     return;
 }
@@ -1560,7 +1560,7 @@ sub passwdUser ($)
 
     esmith::cgi5::genHeaderNonCacheable ($q, \%conf, 'Reset password for user account');
 
-    print $q->startform
+    print $q->start_form
 	(-method => 'POST', -action => $q->url (-absolute => 1));
 
     my $acct = $q->param ('acct');
@@ -1600,7 +1600,7 @@ sub passwdUser ($)
 			  -default => 'performPasswd');
     }
 
-    print $q->endform;
+    print $q->end_form;
     esmith::cgi::genFooter($q);
     return;
 }
@@ -1726,7 +1726,7 @@ sub lockUser ($)
 
     esmith::cgi5::genHeaderNonCacheable ($q, \%conf, 'Lock user account verify');
 
-    print $q->startform
+    print $q->start_form
 	(-method => 'POST', -action => $q->url (-absolute => 1));
 
     my $name = $properties {'FirstName'} . ' ' . $properties {'LastName'};
@@ -1752,7 +1752,7 @@ sub lockUser ($)
 		      -override => 1,
 		      -default  => 'performLock');
 
-    print $q->endform;
+    print $q->end_form;
     esmith::cgi::genFooter($q);
     return;
 }
@@ -1913,7 +1913,7 @@ sub showHelp ($)
 
         ($q, \%conf, 'User Account Help');
 
-    print $q->startform (-method => 'POST',
+    print $q->start_form (-method => 'POST',
                          -action => $q->url (-absolute => 1));
 
     print $q->table ({border => 0, cellspacing => 0, cellpadding => 4},
@@ -1942,7 +1942,7 @@ Admin may place limits on the numbers of users that may be created
 
 </pre>   ')));
 
-    print $q->endform;
+    print $q->end_form;
 #    print $q->p ($q->hr, $q->font ({size => "-1"}, "www.dungog.net/sme ",
     esmith::cgi::genFooter($q);
     return;
